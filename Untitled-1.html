@@ -1,0 +1,495 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd" >
+<html xmlns="http://www.w3.org/1999/xhtml"><head>
+		
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+		<title>Tamil Nadu e-District</title>
+		 <link rel="shortcut icon" href="/mislogin/img/tamil.ico" />
+        <link rel="icon" href="/mislogin/img/tamil.ico" type="image/x-icon" /> 
+	 
+
+	
+	<link rel="stylesheet" href="assets/css/bootstrap.min.css" media="all" /> 
+	<link rel="stylesheet" href="assets/css/font-awesome.min.css" media="all" />  
+	<link rel="stylesheet" href="assets/css/bootstrap-theme.css" media="all" />  
+	<link rel="stylesheet" href="assets/css/style.css" media="all" /> 
+  
+	<!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries --> 
+	<!--[if lt IE 9]>
+	<script src="assets/jschennai/html5shiv.js" defer="defer"></script>
+	<script src="assets/jschennai/respond.min.js" defer="defer"></script>
+	<![endif]-->
+   <link rel="stylesheet" type="text/css" href="font-awesome/css/font-awesome.min.css" media="all" />
+  <link rel="stylesheet" type="text/css" href="bootstrap/css/bootstrap.min.css" media="all" />
+    <script type="text/javascript" src="jschennai/jquery.min.js" defer="defer"><!--
+
+//--></script>
+ <script type="text/javascript" defer="defer"><!--
+ 
+  
+     var tenth = ''; 
+     function ninth() { 
+         if (document.all) { 
+             (tenth); 
+             alert("Right Click Disable"); 
+             return false; 
+         } 
+     } 
+  
+     function twelfth(e) { 
+         if (document.layers || (document.getElementById)) { 
+          if(!document.all){
+             if (e.which == 2 || e.which == 3) { 
+                 (tenth); 
+                 return false; 
+             } 
+          } 
+         }
+     } 
+     if (document.layers) { 
+         document.captureEvents(Event.MOUSEDOWN); 
+         document.onmousedown = twelfth; 
+     } else { 
+         document.onmouseup = twelfth; 
+         document.oncontextmenu = ninth; 
+     } 
+     document.oncontextmenu = new Function('alert("Right Click Disable"); return false');
+
+//--></script><link rel="stylesheet" media="screen" type="text/css" href="/mislogin/rfRes/skinning_both.ecss.xhtml?db=eAFrtdcwBgADWAEg" /><script type="text/javascript" src="/mislogin/javax.faces.resource/jquery.js.xhtml"><!--
+
+//--></script><script type="text/javascript" src="/mislogin/javax.faces.resource/richfaces.js.xhtml"><!--
+
+//--></script><script type="text/javascript" src="/mislogin/javax.faces.resource/richfaces-base-component.js.xhtml"><!--
+
+//--></script><script type="text/javascript" src="/mislogin/javax.faces.resource/richfaces-event.js.xhtml"><!--
+
+//--></script><script type="text/javascript" src="/mislogin/javax.faces.resource/message.js.xhtml?ln=org.richfaces"><!--
+
+//--></script><link rel="stylesheet" media="screen" type="text/css" href="/mislogin/rfRes/msg.ecss.xhtml?db=eAFrtdcwBgADWAEg&amp;ln=org.richfaces" /><script type="text/javascript" src="/mislogin/javax.faces.resource/popupPanel.js.xhtml?ln=org.richfaces"><!--
+
+//--></script><script type="text/javascript" src="/mislogin/javax.faces.resource/popupPanelBorders.js.xhtml?ln=org.richfaces"><!--
+
+//--></script><script type="text/javascript" src="/mislogin/javax.faces.resource/popupPanelSizer.js.xhtml?ln=org.richfaces"><!--
+
+//--></script><link rel="stylesheet" media="screen" type="text/css" href="/mislogin/rfRes/popupPanel.ecss.xhtml?db=eAFrtdcwBgADWAEg&amp;ln=org.richfaces" /><script type="text/javascript" src="/mislogin/javax.faces.resource/jsf.js.xhtml?ln=javax.faces"><!--
+
+//--></script><script type="text/javascript" src="/mislogin/javax.faces.resource/richfaces-queue.js.xhtml"><!--
+
+//--></script><script type="text/javascript" src="/mislogin/javax.faces.resource/status.js.xhtml?ln=org.richfaces"><!--
+
+//--></script></head>
+	<script type="text/javascript" defer="defer"><!--
+
+	
+	
+function placeHolderFunction() {
+	              var value= document.getElementById('status:applicationNo').value;
+	              if(value=='')
+	              {
+	                document.getElementById('status:applicationNo').value='acknowledgement no';
+	                document.getElementById('status:applicationNo').style.backgroundColor="#FFFFFF"; 
+	                document.getElementById('status:applicationNo').style.color="#c0c0c0"; 	
+	               } 
+	                return false;
+	              }
+	              function onSubmit(){    
+                  var value= document.getElementById('status:applicationNo').value;
+	                 if(value=='acknowledgement no'){
+	                  document.getElementById('status:applicationNo').value='';	
+	                 }
+	                 } 
+	               function appNoSelection(val){
+                        var value= document.getElementById('status:applicationNo').value;
+                        if(val=='2'){
+                        if(value==''){
+	                     document.getElementById('status:applicationNo').value='acknowledgement no';
+	                      document.getElementById('status:applicationNo').style.backgroundColor="#FFFFFF"; 	
+	                      document.getElementById('status:applicationNo').style.color="#c0c0c0"; 	
+	                     }
+	                     }else{
+	                    if(value=='acknowledgement no'){
+	                      document.getElementById('status:applicationNo').value='';
+	                      document.getElementById('status:applicationNo').style.backgroundColor="#FFFFFF"; 
+	                      document.getElementById('status:applicationNo').style.color="#000000"; 	
+	                      }
+	                    }
+                     } 
+                     function showMessage(){
+                    var found= document.getElementById('status:notfundmsg').value
+                     if(found=='true')
+                     {
+                     	alert('appplication number not found');
+                     	}
+                     	
+                     }
+
+//--></script>
+		 <style type="text/css">
+ 
+  .contentheadlogin
+  {
+  border-bottom:1px solid #c0c0c0;
+  
+   
+  font-size:12px;
+  }
+
+
+
+   .lblheadtxt
+      {
+       background: rgb(238,238,238); /* Old browsers */
+background: -moz-linear-gradient(left, rgba(238,238,238,1) 0%, rgba(255,255,255,1) 43%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right top, color-stop(0%,rgba(238,238,238,1)), color-stop(43%,rgba(255,255,255,1))); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(left, rgba(238,238,238,1) 0%,rgba(255,255,255,1) 43%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(left, rgba(238,238,238,1) 0%,rgba(255,255,255,1) 43%); /* Opera 11.10+ */
+background: -ms-linear-gradient(left, rgba(238,238,238,1) 0%,rgba(255,255,255,1) 43%); /* IE10+ */
+background: linear-gradient(to right, rgba(238,238,238,1) 0%,rgba(255,255,255,1) 43%); /* W3C */
+filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#eeeeee', endColorstr='#ffffff',GradientType=1 );
+font-size:14px;
+font-weight:bold;
+padding:3px 7px;
+      }
+
+
+ .contenttextloginpanel
+  {
+   width:90%;
+   height:275px;
+  margin:3% 5%;
+   
+   float:left;
+   
+ 
+   font-style:verdana;
+   font-size:1.0em;
+   
+     background: #ffffff; /* Old browsers */
+  border-radius:10px;
+  }
+  .btnExtra{
+  padding-left:50px;
+      padding-right:50px
+}
+
+ input[type="password" ], input[type="text" ]
+ {
+ width:100%;
+ margin:5px 0;
+ }
+</style><body>
+		 
+	 <div class="tophead">
+	<div class="container">
+	 <div class="row">
+	 <div class="col-md-1">  <select name="lang_select" id="lang_select" style="height: 33px;display:none" onchange="changeMyLanguage()">							
+								<option value="en">English</option>
+							<!--	 <option value="hi">हिन्दी</option> -->
+								<option value="tel">தமிழ்</option>							
+								<!-- <option value="beng">&#2477&#2447&#2472&#2509&#2455&#2482&#2495</option> -->
+							</select></div> 
+	<div class="col-md-9">	</div>
+	<div class="col-md-2 search"><form id="status" name="status" method="post" action="/mislogin/DownloadCertificate.xhtml" enctype="application/x-www-form-urlencoded">
+          <table align="right" cellpadding="0" cellspacing="0" width="100%">
+           <tr>
+           
+            
+          
+          
+           	<td style="color:#FFFFE0;" class="srchcont"> 
+             
+            
+           
+          <table class="srchcontain" cellpadding="0" cellspacing="0">
+          <tr>
+          <td style="color:#ffffff">
+           	<label style="display:none">Application Status </label> </td>
+       		<td><input id="status:applicationNo" name="status:applicationNo" type="text" value="" onfocus="appNoSelection(1)" onblur="appNoSelection(2)" maxlength="20" style="width:100% !important" class="inptsrch" />  
+       		</td>
+       		<td><a href="#" onclick="jsf.util.chain(document.getElementById('status:j_id1454165641_1f492a10'), event,'onSubmit();', 'jsf.ajax.request(\'status:j_id1454165641_1f492a10\',event,{execute:\'status:applicationNo\',render:\'status:msgtxt status:panel status:notfundmsg status:showSubPanel\',\'javax.faces.behavior.event\':\'action\'})'); return false;" id="status:j_id1454165641_1f492a10" name="status:j_id1454165641_1f492a10" class="fa fa-search button btn btn-primary"></a><span id="status:panel">
+						<script><!--
+placeHolderFunction();
+//--></script></span><input type="hidden" id="status:notfundmsg" name="status:notfundmsg" value="false" /><span id="status:showSubPanel">
+							<script><!--
+showMessage();
+//--></script></span>
+			</td>
+       		
+       		
+       		</tr></table> 
+       		  
+       		
+           
+           </td>
+        
+           </tr>
+           
+           <tr>
+           <td colspan="5" style="display:none"><span id="status:msgtxt" style="                      font-size: 12px;                      background: #ffffff;                      color: #ffffff;                       "></span>
+           </td>
+           </tr>
+           </table><input type="hidden" name="status_SUBMIT" value="1" /><input type="hidden" name="javax.faces.ViewState" id="javax.faces.ViewState" value="IbTollqlI8NZyf69KoL5NKqkIfQJJYzgr3e79XpjienWfzlZRi00hzBZJTbhHnhj4Yz+XI3sdWjIJINex/EaJ+nFZusMvfRA6OuqIMNzfdNY3xcO+WIVxc8DMLRlkQzcsMD6aA==" /></form>
+             </div>
+	</div></div>
+	</div>
+	<div class="navbar navbar-inverse">
+	
+		<div class="container">
+			
+			<div class="navbar-header">
+				<!-- Button for smallest screens -->
+				<button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse"><span class="icon-bar"></span><span class="icon-bar"></span><span class="icon-bar"></span></button>
+				<a class="navbar-brand" href="home.xhtml">
+					<img src="assets/images/logo.png" alt="e-District Tamil Nadu logo" /></a>
+			</div>
+			<div class="navbar-collapse collapse">
+				<ul class="nav navbar-nav pull-right mainNav">
+					<li><a href="home.xhtml">Home</a></li>
+					<li><a href="about.xhtml">About</a></li>
+					<!-- <li><a href="services.xhtml">List of Services</a></li> -->
+						<!--<li><a href="VerifyCerti.xhtml">Verify Certificate</a></li> -->
+					<!--	<li><a href="price.html">e-District</a></li> -->
+					
+					 					<li class="dropdown">
+						<a href="#" class="dropdown-toggle" data-toggle="dropdown">Login <b class="caret"></b></a>
+						<ul class="dropdown-menu">
+							 
+							<!-- <li><a href="CitizenLogin.xhtml">Citizen Login</a></li> -->
+							<!-- <li><a  href="DepartLogin.xhtml">Department Login</a></li>
+							<li><a href="cscLogin.xhtml">CSC Login</a></li> -->
+							<li><a href="reportLogin.xhtml">Report Login</a></li>
+						</ul>
+					</li>
+					<li><a href="contactChennai.xhtml">Contact</a></li>
+
+				</ul>
+			</div>
+			<!--/.nav-collapse -->
+		</div>
+	</div>
+		
+		  <div><head>
+	 <script type="text/javascript"><!--
+
+	  function certificateValidate() 
+		    {
+		    	var certNo = document.getElementById("verify:appnum").value;
+		    	if(certNo==0 & certNo!="") {
+		    		alert("Certificate Number can not accept  "+certNo+" only.");
+		    		document.getElementById("verify:appnum").value='';
+		    		document.getElementById("verify:msg").value='';
+		    	}
+		      else if(!(certNo.startsWith("TN-"))) {
+		    		alert("Invalid Certificate Number !");
+		    		document.getElementById("verify:appnum").value='';
+		    		document.getElementById("verify:msg").value='';
+		    		document.getElementById("verify:captchaId").value='';
+		    	}
+		    }
+	 function initialize() 
+		{
+			$('#change').click();
+		}
+	
+//--></script>
+	 	 
+	 <style type="text/css">
+	  .height350
+	 {
+	 min-height:350px;
+	 }
+	 .modal-content
+	 {
+	 height:330px;
+	 }
+	 
+	 .show
+	 {
+	 position:relative;
+	 }
+	 .col1
+	 {
+	  border-left:1px solid #c0c0c0;
+	  border-top:1px solid #c0c0c0;
+	  padding:3px;
+	 }
+	 	 .col2
+	 {
+	  border-left:1px solid #c0c0c0;
+	  border-top:1px solid #c0c0c0;
+	 }
+	 	 .col3
+	 {
+	  border-left:1px solid #c0c0c0;
+	  border-top:1px solid #c0c0c0;
+	  border-right:1px solid #c0c0c0;
+	  padding:3px;
+	  font-weight:bold;
+	 }
+	 	 .col4
+	 {
+	  border-left:1px solid #c0c0c0;
+	  border-top:1px solid #c0c0c0;
+	 }
+	 
+	fieldset {
+   
+    border-color: #f7fff4 !Important;
+    background: #f7fff4 !important;
+}
+
+	legend {
+  
+    border-bottom: 1px solid #6b6b6b !Important;
+    color: #42a51b !Important;
+    FONT-SIZE: 18PX;
+    font-family: Arial;
+    font-weight: 300 !important;
+}
+	 
+	 </style></head><body>
+ 
+        <header id="head" class="secondary">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-10 ">
+                    <h2>Download Certificate</h2>
+                </div>
+            </div>
+        </div>
+    </header>
+            
+          <div class="container height350">
+				<div class="row">
+				<section class="col-sm-10 maincontent">
+                <h3 style="display:none">Please Enter Valid Certificate No.</h3><form id="verify" name="verify" method="post" action="/mislogin/DownloadCertificate.xhtml" enctype="application/x-www-form-urlencoded" class="form-light mt-20"> 
+			 	<div class="form-group">
+            	<div class="row" style="margin-top:50px; ">
+								<div class="col-md-3">
+								<label style="color: #337ab7;font-weight: bold;font-size: 16px;margin-top: 9px;">Certificate Number <b style="color: red;" class="astrtxt">*</b></label>
+								</div>
+								<div class="col-md-6"><input id="verify:appnum" name="verify:appnum" type="text" value="TN-4202508149055" maxlength="25" class="form-control" autocomplete="off" /><span class="rf-msg " id="verify:j_id743939412_2cce58db"></span>
+							</div>
+							
+					<div class="col-md-12">   
+				             <table>
+				             <tr align="center">
+				             <td width="100px"><img id="verify:capimg" src="/mislogin/mislogin/../Captcha.jpg" alt="captcha" /></td>
+				             <td><a href="#" onclick="return jsf.util.chain(document.getElementById('verify:change'), event,'initialize();', 'return myfaces.oam.submitForm(\'verify\',\'verify:change\');');" id="verify:change">
+				               <img src="img/refresh_icon.png" width="30px" height="30px" alt="change" /></a>
+				              </td>
+				            </tr>
+				           </table>
+				          </div> 
+						 <div class="col-md-3">
+              				<label class="control-label" style="color: #337ab7;font-weight: bold;font-size: 16px;margin-top: 9px;">Enter captcha</label>
+              			</div>
+              			<div class="col-md-6"><input id="verify:captchaId" name="verify:captchaId" type="text" value="" maxlength="20" class="form-control" autocomplete="off" /><span class="rf-msg " id="verify:j_id743939412_2cce5922"></span>
+								
+  						</div>
+					  <div class="col-md-12"><input id="verify:Search1" name="verify:Search1" type="submit" value="Search" onclick="jsf.util.chain(document.getElementById('verify:Search1'), event,'certificateValidate();;', 'jsf.ajax.request(\'verify:Search1\',event,{execute:\'verify:appnum verify:captchaId\',render:\'verify verify:appnum verify:captchaId verify:srch verify:msg verify:download verify:panel\',\'javax.faces.behavior.event\':\'action\'})'); return false;" style="width:100%" class="btn btn-danger" /><span id="verify:panel">
+					         <script><!--
+initialize();
+//--></script></span>
+						</div>
+						 </div>
+								<div class="row">
+							      <div class="col-md-12"><table id="verify:msg" width="70%" style="margin:0 0 0 1%"><tbody>
+<tr><td><span style="color:red;" class="textcontent">Please enter vallid captcha</span></td></tr>
+</tbody>
+</table> 
+							 </div><span id="verify:srch"></span>	
+					 </div>
+				 </div><input type="hidden" name="verify_SUBMIT" value="1" /><input type="hidden" name="javax.faces.ViewState" id="javax.faces.ViewState" value="IbTollqlI8NZyf69KoL5NKqkIfQJJYzgr3e79XpjienWfzlZRi00hzBZJTbhHnhj4Yz+XI3sdWjIJINex/EaJ+nFZusMvfRA6OuqIMNzfdNY3xcO+WIVxc8DMLRlkQzcsMD6aA==" /></form><div id="popup" style="visibility: hidden;"><div class="rf-pp-shade" id="popup_shade" style="z-index:100;"><button class="rf-pp-btn" id="popupFirstHref"></button></div><div class="rf-pp-cntr " id="popup_container" style="position: fixed; z-index:100; "><div class="rf-pp-shdw" id="popup_shadow"></div><div class="rf-pp-cnt-scrlr" id="popup_content_scroller"><div class="rf-pp-cnt" id="popup_content"><img src="/mislogin/img/ajaxpop-loader.gif" alt="loader" class="progresswait" /><span id="ajaxStatus"><span style="display:none" class="rf-st-start"></span><span class="rf-st-stop"></span><script type="text/javascript"><!--
+new RichFaces.ui.Status("ajaxStatus",{"onstop":function(event){RichFaces.$('popup').hide(); return false;},"onstart":function(event){RichFaces.$('popup').show()}} )
+//--></script></span></div></div></div><script type="text/javascript"><!--
+new RichFaces.ui.PopupPanel("popup",{"height":220,"width":220} );
+//--></script></div>
+    	 </section>
+  </div>
+  </div><script type="text/javascript"><!--
+$(document).ready(function() {
+new RichFaces.ui.Message("verify:j_id743939412_2cce58db",{"forComponentId":"verify:appnum","showSummary":false,"showDetail":true} )
+new RichFaces.ui.Message("verify:j_id743939412_2cce5922",{"forComponentId":"verify:captchaId","showSummary":false,"showDetail":true} )
+});
+
+//--></script></body>
+			</div>
+		
+		  <footer id="footer">
+ 
+		 
+	 
+		<div class="footer2">
+			<div class="container">
+				<div class="row">
+
+					<div class="col-md-6 tpanel">
+						<div class="tpanel-body">
+							<p class="simplenav">
+								<a href="home.xhtml">Home</a> | 
+								<a href="about.xhtml">About</a> |
+								<!-- <a href="services.xhtml">List of Services</a> | -->
+							 
+							 
+								<a href="contactChennai.xhtml">Contact</a>
+							</p>
+						</div>
+					</div>
+
+					<div class="col-md-6 tpanel">
+						<div class="tpanel-body">
+							<p class="text-right">
+								Copyright  2015.  <a href="#" rel="develop">Government of Tamil Nadu</a>
+								 <a href="#" rel="develop">Version 1.4.0.0 </a>
+							</p>
+						</div>
+					</div>
+
+				</div>
+				<!-- /row of panels -->
+			</div>
+		</div>
+	</footer>
+	
+		<script src="assets/js/modernizr-latest.js"><!--
+
+//--></script> 
+	<script type="text/javascript" src="assets/js/jquery.min.js"><!--
+
+//--></script>
+    <script type="text/javascript" src="assets/js/fancybox/jquery.fancybox.pack.js"><!--
+
+//--></script>
+    
+    <script type="text/javascript" src="assets/js/jquery.mobile.customized.min.js"><!--
+
+//--></script>
+    <script type="text/javascript" src="assets/js/jquery.easing.1.3.js"><!--
+
+//--></script> 
+   
+    <script src="assets/js/bootstrap.min.js"><!--
+
+//--></script> 
+	<script src="assets/js/custom.js"><!--
+
+//--></script>
+  	
+  	<script type="text/javascript" defer="defer"><!--
+
+  		jQuery(document).keypress(function(event){
+    if(event.keyCode == 13){
+        return true;
+    }
+	});
+  	
+//--></script>
+		 <div class="clear"></div><script type="text/javascript"><!--
+$(document).ready(function() {
+new RichFaces.ui.Message("verify:j_id743939412_2cce58db",{"forComponentId":"verify:appnum","showSummary":false,"showDetail":true} )
+new RichFaces.ui.Message("verify:j_id743939412_2cce5922",{"forComponentId":"verify:captchaId","showSummary":false,"showDetail":true} )
+});
+
+//--></script></body>
+</html>

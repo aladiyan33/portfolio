@@ -1,0 +1,194 @@
+html, body{
+    height: 170%;
+    margin: 0;
+    padding: 0;
+
+}
+.bg{
+    color: goldenrod;
+    background-image: url(IMG-20250818-WA0007.jpg);
+    
+    height: 130%;
+    position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+.one{
+    font-family: cursive;
+    padding-left: 5%;
+    padding-top: 2%;
+    background-image: url();
+    padding-bottom: 2%;
+
+}
+#o{
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 50%;
+}
+#o,h1,.K{
+    display: inline;
+    
+}
+p{
+    color: blue;
+}
+.K{
+    
+    color: goldenrod;
+    margin-left: 20px;
+    cursor: pointer;
+}
+a:hover{
+    color: chocolate;
+}
+#oo{
+    font-family: fantasy;
+    padding-left: 400px;
+    position: relative;
+    
+}
+a{
+    text-decoration: none;
+    color: goldenrod;
+}
+#q{
+ 
+ padding-left: 50%;
+ margin-top: px;
+ border-radius: 50%;
+}
+#about{
+    float: inline-end;
+    border-radius: 10px;
+    border-color: blue;
+    border-style: solid;
+    margin-right: 22%;
+    margin-top: 10%;
+    max-width: 400px;
+    padding-top: 15px;
+    position:relative;
+}
+#cc{
+    display: inline-table;
+    margin-left: 20px;
+}
+li{
+    margin-bottom: 20px;
+}
+.mm{
+    border-radius: 40%;
+    display: inline;
+    margin-top: 6%;
+    margin-left: 13%;
+}
+.title{
+    width: 100%;
+    background-color: #22304D;
+}
+#skills{
+    text-align: center;
+
+}
+#skills{
+
+    border-radius: 10px;
+    border-color: blue;
+    border-style: solid;
+    margin-left: 19%;
+    margin-top: 15%;
+    max-width: 400px;
+    background-image: url();
+    padding-top: 15px;
+    position:relative;
+}
+.ml{
+    border-radius: 90%;
+    display: inline;
+    margin-right: 15%;
+    margin-top: 5%;
+    float: inline-end;
+}
+.container div{
+    width: 200px;
+    color: aliceblue;
+    padding-top: 30px;
+  
+    
+}
+.container{
+    display: flex;
+    justify-content: space-around;
+
+}
+#con{
+    
+    font-size: larger;
+}
+#qw{
+    
+    padding-left: 50%;
+    margin-top: 40px;
+    border-radius: 50%;
+   }
+   #qe{
+   
+    padding-left: 50%;
+    margin-top: 40px;
+    border-radius: 50%;
+   }
+   #qr{
+   
+    padding-left: 50%;
+    margin-top: 40px;
+    border-radius: 50%;
+   }
+#qt{
+   
+    padding-left: 50%;
+    margin-top: 40px;
+    border-radius: 50%;
+}
+#button{
+    text-align: center;
+
+   }
+#bac{
+    height: 30%;
+    position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(file_00000000cbbc61f8abe1d45fe056a62b.png);
+   }
+.mo{
+   
+    display: none;
+   
+   
+}
+.mw{
+    
+    display: inline;
+    
+}
+.mi{
+   
+    display: none;
+    
+}
+#photos{
+    margin-top: 30px;
+    margin-left: 30%;
+}
+.mkk{
+    border-radius: 60%;
+    display: none;
+    margin-top: 6%;
+    margin-left: 12%;
+}
+#fbutton{
+    background-color: gold;
+    cursor: pointer;
+    font-size: large;
+    font-family: fantasy;
+}
